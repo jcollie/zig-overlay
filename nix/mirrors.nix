@@ -7,7 +7,6 @@
   "https://zig-mirror.tsimnet.eu/zig"
   "https://zig.bcr.ist"
   "https://zig.chainsafe.dev"
-  "https://zig.karearl.com/zig"
   "https://zig.linus.dev/zig"
   "https://zig.mirror.mschae23.de/zig"
   "https://zig.savalione.com"
