@@ -381,5 +381,11 @@
       hash = "sha256-e2HuWDuZ2z7u+aR5ToUAU362nfgSFJi1uV1jqY21GxE=";
       url = "https://ziglang.org/builds/zig-s390x-linux-0.18.0-dev.1339+1ca205940.tar.xz";
     }
+    {
+      version = "0.18.0-dev.1343+917888f26";
+      date = "2026-11-29";
+      hash = "sha256-JWn00ajlw9AlejZcZZzQzjjts1cBtZSMtAuXSnEYhSU=";
+      url = "https://ziglang.org/builds/zig-s390x-linux-0.18.0-dev.1343+917888f26.tar.xz";
+    }
   ];
 }
