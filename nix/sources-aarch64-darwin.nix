@@ -8763,5 +8763,11 @@
       hash = "sha256-nnCOdeVTw7jzsN841pMFKQjPqp+RYY0AUYeheWkScOM=";
       url = "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.1343+917888f26.tar.xz";
     }
+    {
+      version = "0.18.0-dev.1345+048b3ec32";
+      date = "2026-11-30";
+      hash = "sha256-40Dae4cVT5y9z7bEgynr/OeZSTosL4e628NVxa4Xox4=";
+      url = "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.1345+048b3ec32.tar.xz";
+    }
   ];
 }
