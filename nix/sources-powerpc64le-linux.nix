@@ -423,5 +423,11 @@
       hash = "sha256-CdbGJQmcnLQQ/dWkzBpRAtBmF4BYipp5wxtUdzlj4hI=";
       url = "https://ziglang.org/builds/zig-powerpc64le-linux-0.18.0-dev.1345+048b3ec32.tar.xz";
     }
+    {
+      version = "0.18.0-dev.1373+7d78b5fb5";
+      date = "2026-12-01";
+      hash = "sha256-li1Pm8i4gemQB+iIBnTzFBjcHYbJDJAR75zBEI6t6dM=";
+      url = "https://ziglang.org/builds/zig-powerpc64le-linux-0.18.0-dev.1373+7d78b5fb5.tar.xz";
+    }
   ];
 }
