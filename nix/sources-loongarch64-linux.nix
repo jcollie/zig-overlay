@@ -411,5 +411,11 @@
       hash = "sha256-d0wjZD1zUlZsfc5bIBj7A0IAOD46Twi/1dgJEKJxPxI=";
       url = "https://ziglang.org/builds/zig-loongarch64-linux-0.18.0-dev.1374+ee68fbe0c.tar.xz";
     }
+    {
+      version = "0.18.0-dev.1385+f20d3fbca";
+      date = "2026-12-02";
+      hash = "sha256-LmG0wSuhd3IZBUpLfDmeiLYICpry9ynwFCTjVm1Un0U=";
+      url = "https://ziglang.org/builds/zig-loongarch64-linux-0.18.0-dev.1385+f20d3fbca.tar.xz";
+    }
   ];
 }
