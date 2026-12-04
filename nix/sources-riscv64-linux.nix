@@ -495,5 +495,11 @@
       hash = "sha256-fReaED5LlFSIgpu7EdvySIZux7WdDiEkWfded1sddcE=";
       url = "https://ziglang.org/builds/zig-riscv64-linux-0.18.0-dev.1385+f20d3fbca.tar.xz";
     }
+    {
+      version = "0.18.0-dev.1399+c621b773a";
+      date = "2026-12-03";
+      hash = "sha256-raMykaobxn7WBMlBONaZh284vg14u+OG0jhUN+srduA=";
+      url = "https://ziglang.org/builds/zig-riscv64-linux-0.18.0-dev.1399+c621b773a.tar.xz";
+    }
   ];
 }
